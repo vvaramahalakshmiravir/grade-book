@@ -103,4 +103,4 @@ Grades: A+ 2, A 2, B 2, C 1, D 2, E 1, F 1
 
 ## What this project taught me
 
-WRITE TWO OR THREE SENTENCES IN YOUR OWN WORDS: WHAT WAS NEW, WHAT WAS HARD, WHAT YOU WOULD DO NEXT.
+I learned how to use classes and objects, save data as JSON and write unit tests. Testing was new to me. Next, I want to add a weighted average.
